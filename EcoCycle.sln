@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EcoCycle", "EcoCycle\EcoCycle.csproj", "{9CE2C565-6092-4939-A49A-08315AB51353}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9CE2C565-6092-4939-A49A-08315AB51353}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9CE2C565-6092-4939-A49A-08315AB51353}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9CE2C565-6092-4939-A49A-08315AB51353}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9CE2C565-6092-4939-A49A-08315AB51353}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {21739D94-0D1B-4002-80AF-18591AAF2DFB}
+	EndGlobalSection
+EndGlobal
